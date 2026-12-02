@@ -1,0 +1,7 @@
+{
+  "installCommand": "apt-get update && apt-get install -y ruby ruby-dev build-essential && gem install jekyll bundler",
+  "buildCommand": "bundle exec jekyll build",
+  "assets": {
+    "directory": "./_site"
+  }
+}
